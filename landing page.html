@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Splash & Coat</title>
+<link rel="stylesheet" href="stylelandingpage.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#"> Splash & Coat</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="hero text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Welcome to My Art World </h1>
+        <p class="lead mt-3">
+            Discover unique handmade paintings that bring life and beauty into your space.
+        </p>
+        <a href="#gallery" class="btn btn-warning btn-lg mt-3">Explore Gallery</a>
+    </div>
+</section>
+
+<section id="gallery" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Our Paintings</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="p1.jpeg" class="card-img-top" alt="Sunset Bliss">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sunset Bliss</h5>
+                        <p class="text-muted">$100</p>
+                        <button class="btn btn-dark" onclick="buyNow('Sunset Bliss')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="p2.jpeg" class="card-img-top" alt="Nature Dream">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Nature Dream</h5>
+                        <p class="text-muted">$120</p>
+                        <button class="btn btn-dark" onclick="buyNow('Nature Dream')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="p3.jpeg" class="card-img-top" alt="Abstract Thoughts">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Abstract Thoughts</h5>
+                        <p class="text-muted">$150</p>
+                        <button class="btn btn-dark" onclick="buyNow('Abstract Thoughts')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="bg-light py-5 text-center">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <p class="mb-4">Interested in a painting? Let’s connect!</p>
+
+        <p><strong> WhatsApp:</strong> +92 306 3888148</p>
+        <p><strong> Instagram:</strong> @splashandcoat</p>
+
+        <button class="btn btn-success"
+            onclick="window.open('https://wa.me/923063888148')">
+            Chat on WhatsApp
+        </button>
+    </div>
+</section>
+
+<footer class="text-center">
+    <p>© 2026 Splash & Coat | Handmade Art</p>
+</footer>
+
+<script>
+function buyNow(paintingName) {
+    let message = "Hi! I'm interested in " + paintingName;
+    window.open("https://wa.me/923063888148?text=" + encodeURIComponent(message));
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
